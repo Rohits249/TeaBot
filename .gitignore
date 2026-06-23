@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------------------
+# Secrets and personal state
+# ---------------------------------------------------------------------------
+.env
+.env.local
+teabot_memory.json
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.python-version
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Vector database and search caches (large, regenerable)
+# ---------------------------------------------------------------------------
+tea_database/
+bm25_cache.pkl
+*.pkl
+
+# ---------------------------------------------------------------------------
+# Scraped data (large, third-party content, regenerable via fetch_*.py)
+# Excluded both to keep the repo small AND because scraped forum data
+# contains usernames we don't have permission to redistribute.
+# ---------------------------------------------------------------------------
+*_bulk.csv
+*_bulk_clean.csv
+*_bulk_clean.pre_aged.csv
+puerh_data.csv
+puerh_data_clean.csv
+discord_teaware_data.csv
+reddit_data.csv
+rednote_*.csv
+dataset_*.csv
+
+# Scraper resume-state files (track already-fetched IDs/URLs)
+*_seen_ids.txt
+*_seen_tids.txt
+*_seen_urls.txt
+
+# User-supplied URL lists (urls.example.txt is committed instead)
+urls.txt
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+*.log
+
+# ---------------------------------------------------------------------------
+# Backups and archives
+# ---------------------------------------------------------------------------
+*.tar.gz
+*.tar
+*.zip
+*.bak
+
+# ---------------------------------------------------------------------------
+# OS / editor cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/
+*.swp
+*.swo

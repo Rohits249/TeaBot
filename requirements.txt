@@ -1,0 +1,20 @@
+# Core retrieval + storage
+chromadb>=1.5,<2.0
+sentence-transformers>=5.0,<6.0
+bm25s>=0.3.9,<0.4
+jieba>=0.42
+
+# LLM client
+google-genai>=2.0,<3.0
+python-dotenv>=1.0
+
+# Scrapers
+requests>=2.31
+trafilatura>=2.0
+aiotieba>=4.0
+
+# Web UI
+gradio>=6.0,<7.0
+
+# Misc
+pandas>=2.0

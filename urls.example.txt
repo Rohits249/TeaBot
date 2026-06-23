@@ -1,0 +1,11 @@
+# urls.example.txt -- copy to urls.txt and add one URL per line.
+# Lines beginning with # are comments.
+#
+# fetch_manual.py reads urls.txt, fetches each URL, runs trafilatura to
+# extract the main body, tags by domain, and writes manual_bulk.csv with
+# the same schema as every other scraper. Use this for one-off WeChat
+# articles, blog posts, Xiaohongshu shares, Zhihu answers, or anything
+# else not covered by a dedicated fetch_*.py.
+
+https://marshaln.com/2025/07/water-redemption/
+https://www.kyarazen.com/
